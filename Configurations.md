@@ -61,7 +61,7 @@ flatte.settings().con = firebaseCon;
 You should set your manifest. You can store your manifest in either json file, database, angular const or any variable.
 
 Detailed information for creating manifest please see:
-* [Understanding Flatte Manifest]()
+* [Understanding Flatte Manifest](https://github.com/Flatte/Flatte-Web/wiki/Understanding-Manifest)
 * [Flatte Online Manifest Builder](https://flatte.manifest.com)
 
 **Available Options:** Object.
@@ -70,6 +70,6 @@ Detailed information for creating manifest please see:
 Predefined is containing some templates to use in manifest. We have set some basic predefined template for you as default in "flatte.js" file.
 
 Detailed information for creating predefined please see:
-* [Understanding Predefined Templates]()
+* [Understanding Predefined Templates](https://github.com/Flatte/Flatte-Web/wiki/Understanding-Predefined-Templates)
 
 **Available Options:** Object.
