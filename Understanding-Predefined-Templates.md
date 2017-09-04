@@ -29,7 +29,7 @@ flatt.settings().predefined[".myFunction"] = function(input){
 }
 ```
 
-> _Predefined template functions are not promised. Flatte will not wait for your promises. If function triggered, you should return value immediately._
+> _Predefined template functions are not promised. Flatte will not wait for your promises. If function has triggered, you should return value immediately._
 
 ## Example
 Custom auth information
