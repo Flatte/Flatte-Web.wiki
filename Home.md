@@ -15,18 +15,18 @@ _Do not hasitate to open an issue. We are waiting for your collaborations to bri
 * [Configurations](https://github.com/Flatte/Flatte-Web/wiki/Configurations)
 
 **Flatte Manifest**
-* [Understanding Manifest]()
-* [ID]()
-* [saveValue]()
-* [deleteValue]()
-* [copy]()
-* [externalEffect]()
-* [function]()
+* [Understanding Manifest](https://github.com/Flatte/Flatte-Web/wiki/Understanding-Manifest)
+* [ID](https://github.com/Flatte/Flatte-Web/wiki/ID)
+* [saveValue](https://github.com/Flatte/Flatte-Web/wiki/saveValue)
+* [deleteValue](https://github.com/Flatte/Flatte-Web/wiki/deleteValue)
+* [copy](https://github.com/Flatte/Flatte-Web/wiki/copy)
+* [externalEffect](https://github.com/Flatte/Flatte-Web/wiki/externalEffect)
+* [function](https://github.com/Flatte/Flatte-Web/wiki/function)
 
 **Predefined Templates**
-* [Understanding Predefined Templates]()
+* [Understanding Predefined Templates](https://github.com/Flatte/Flatte-Web/wiki/Understanding-Predefined-Templates)
 
 **Usage**
-* [Flatte Commands]()
-* [Flatte Do]()
+* [Flatte Commands](https://github.com/Flatte/Flatte-Web/wiki/Flatte-Commands)
+* [Flatte Do](https://github.com/Flatte/Flatte-Web/wiki/Flatte-Do)
 
