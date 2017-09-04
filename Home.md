@@ -6,7 +6,7 @@ Client-Side NOSql Firebase Realtime Database modeling and management system. (on
 This is a beta release. We have not finished all the tests yet.
 Some functions may not work as expected.
 
-**We do not recommend using flatte in your actual projects.**
+**\*We do not recommend using flatte in your actual projects.**
 
 ## Getting Started
 
