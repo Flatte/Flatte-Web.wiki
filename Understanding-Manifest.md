@@ -26,3 +26,35 @@ Contains node's own options. these can be:
 
 ## childs
 Every child nodes will be stored in this property.
+
+## Example
+This manifest makes customer firstName uppercase and makes a copy customer firstName (as sent case) under contact collection.
+```json
+{
+  "customer": {
+    "childs": {
+      "customerID": {
+        "_q": {
+          "ID": true
+        },
+        "childs": {
+          "firstName": {
+            "_q": {
+              "saveValue": {"filter": "uppercase"},
+              "deleteValue": ".null",
+              "copy":[{"saveValue": "$","deleteValue": "null","path": "/contact/#customerID/firstName"}]
+            }
+          }
+        }
+      }
+    }
+  }
+}
+```
+##### Results
+| Incoming data                                    | Recorded data                                    |
+|--------------------------------------------------|--------------------------------------------------|
+| customer/-KrvGZuVwqwerty/firstName:"Elon"         | customer/-KrvGZuVwqwerty/firstName:"**ELON**"     |
+| customer/-KrvGZuVwqwerty/lastName:"Musk"         | customer/-KrvGZuVwqwerty/lastName:"Musk"         |
+| customer/-KrvGZuVwqwerty/twitter:"@elonmusk"     | customer/-KrvGZuVwqwerty/twitter:"@elonmusk"     |
+|                                                  | **contact/-KrvGZuVwqwerty/firsName:"Elon"**      |
