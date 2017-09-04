@@ -26,6 +26,8 @@ Allows you to see progress of "flatte.do" in console. Action will return results
 
 **Available Options:** true / false.
 
+
+
 ## baseRef
 flatte uses this as baseRef of actions. Manifest will be affected with baseRef. (If you have users you can set baseRef depends on these users db path.)
 
@@ -54,3 +56,20 @@ var firebaseCon = firebase.initializeApp(config);
 ```javascript
 flatte.settings().con = firebaseCon;
 ```
+
+## manifest
+You should set your manifest. You can store your manifest in either json file, database, angular const or any variable.
+
+Detailed information for creating manifest please see:
+* [Understanding Flatte Manifest]()
+* [Flatte Online Manifest Builder](https://flatte.manifest.com)
+
+**Available Options:** Object.
+
+## predefined
+Predefined is containing some templates to use in manifest. We have set some basic predefined template for you as default in "flatte.js" file.
+
+Detailed information for creating predefined please see:
+* [Understanding Predefined Templates]()
+
+**Available Options:** Object.
