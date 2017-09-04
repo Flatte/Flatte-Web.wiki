@@ -6,19 +6,27 @@ Client-Side NOSql Firebase Realtime Database modeling and management system. (on
 This is a beta release. We have not finished all the tests yet.
 Some functions may not work as expected.
 
-**\* We do not recommend using flatte in your actual projects.**
+**We do not recommend using flatte in your actual projects.**
 
-## Getting Started
+_Do not hasitate to open an issue. We are waiting for your collaborations to bring this project to a higher level. We are paying attentions on feedbacks._
 
-These instructions will get you a copy of the project up and running on your local machine for development and testing purposes. See deployment for notes on how to deploy the project on a live system.
+**Getting Started**
+* [Installing](https://github.com/Flatte/Flatte-Web/wiki/Installing)
+* [Configurations](https://github.com/Flatte/Flatte-Web/wiki/Configurations)
 
-### Prerequisites
+**Flatte Manifest**
+* [Understanding Manifest]()
+* [ID]()
+* [saveValue]()
+* [deleteValue]()
+* [copy]()
+* [externalEffect]()
+* [function]()
 
-There are not many prerequisites required to build and run this project, but you'll need the following:
+**Predefined Templates**
+* [Understanding Predefined Templates]()
 
-* Firebase
-* AngularJs
+**Usage**
+* [Flatte Commands]()
+* [Flatte Do]()
 
-## Flatte Manifest Builder 
-Easy and free registration
-[Flatte Manifesto Builder](https://flatte.maxabab.com)
