@@ -16,15 +16,15 @@
   }
 }
 ```
-## path:
+## path
 The path of copy collection. You can use parent nodes' ID's with # (hastag).
 
 **Available Options**: String.
 
-## save:
+## save
 The same usage with "[saveValue](https://github.com/Flatte/Flatte-Web/wiki/saveValue)".
 
-## delete:
+## delete
 The same usage with "[deleteValue](https://github.com/Flatte/Flatte-Web/wiki/deleteValue)".
 
 ## Examples
