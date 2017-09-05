@@ -65,6 +65,17 @@ flatte.do([
 **Available Options**: false / true / "permanent"
 
 ## Examples
+If we have a database like;
+```json
+{
+  customers: {
+    customerID-1: {
+      uid: "AYhGlquQYfOspZKxMb8w3TNTDYT2"
+    }
+  }
+}
+```
+
 #### Example 1
 This will append "firstName" and "lastName" to "customerID-1"
 ```javascript
@@ -76,16 +87,41 @@ flatte.do([
   }
 ]);
 ```
+_Result_
+```json
+{
+  customers: {
+    customerID-1: {
+      uid: "AYhGlquQYfOspZKxMb8w3TNTDYT2",
+      firstName: "John",
+      lastName: "Doe"
+    }
+  }
+}
+```
+
 #### Example 2
 This will replace "firstName" and "lastName" of "customerID-1" with "age" and "genre".
 ```javascript
 flatte.do([
   {
     ref: "customers/customerID-1",
-    data: { "age": 12, "genre": "male" },
+    data: { "age": 12, "genre": "Male" },
     set: true
   }
 ]);
+```
+_Result_
+```json
+{
+  customers: {
+    customerID-1: {
+      uid: "AYhGlquQYfOspZKxMb8w3TNTDYT2",
+      age: 12,
+      genre: "Male"
+    }
+  }
+}
 ```
 
 > _We recommend you to think various complex scenarios and make some tests. [Flatte Manifest Builder](https://flatte.maxabab.com/) will help you to create a manifest and you can run your tests, easily_
