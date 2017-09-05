@@ -50,7 +50,7 @@ The same usage with "[deleteValue](https://github.com/Flatte/Flatte-Web/wiki/del
         _q: {
           copy: [
             {
-              path: "customerLists/#customerID/firstName",
+              path: "customersList/#customerID/firstName",
               save: "$",
               delete: ".null"
             }
