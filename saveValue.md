@@ -35,14 +35,14 @@
 * limitTo
 ```javascript
 { filter : "limitTo", params : "3,0" //params: "limit, begin" }
-// ! Works with only strings. This examle returns first 3 character of income value.
+// ! Works with only strings. This examle returns first 3 character of incoming value.
 ```
 * number
 ```javascript
 { filter : "number", params : "3" //params: "fractionSize" }
 ```
 
-> _Filters can only be applied on income data._
+> _Filters can only be applied on incoming data._
 
 ## Examples
 ```javascript
@@ -66,13 +66,13 @@
               // Income data
               saveValue: "$"
     
-              // Whatever data income flatte will not do anything about that field. Discards sent data.
+              // Whatever data is sent flatte will not do anything about that field. Discards sent data.
               saveValue: ".doNothing"
 
-              // Filter income value.
+              // Filter incoming value.
               saveValue: {filter:"lowercase"}
 
-              // Discard income data and set as defined
+              // Discard incoming data and set as defined
               saveValue: null / true / false / "a string" / {"an":"object"} / ["an","array"]
 
               // Predefined
@@ -86,4 +86,4 @@
 }
 ```
 
-> _**!Important**: Predefined function is not supported to recieve income data for now. You can pass constants as written in brackets_
+> _**!Important**: Predefined function is not supported to recieve incoming data for now. You can pass constants as written in brackets_
