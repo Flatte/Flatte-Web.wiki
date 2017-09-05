@@ -63,10 +63,16 @@
         _q: {
           // Income data
           saveValue: "$"
+
           // Whatever data income flatte will not do anything about that field. Discards sent data.
           saveValue: ".doNothing"
+
+          // Filter income value.
+          saveValue: {filter:"lowercase"}
+
           // Discard income data and set as defined
           saveValue: null / true / false / "a string" / {"an":"object"} / ["an","array"]
+
           // Predefined
           saveValue: ".timestamp" / ".myFunction('213')"
         },
