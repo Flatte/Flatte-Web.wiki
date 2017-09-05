@@ -47,35 +47,39 @@
 ## Examples
 ```javascript
 {
-  testID: {
-    _q: {
-      ID: true
-    },
+  tests: {
     childs: {
-      id: {
+      testID: {
         _q: {
-          // ID of self node or parent nodes.
-          // This line is for demonstration. If "#testID/id" field is not sent, saveValue will not be triggered.
-          saveValue: "#testID"
+          ID: true
         },
-      }
-      firstName: {
-        _q: {
-          // Income data
-          saveValue: "$"
+        childs: {
+          id: {
+            _q: {
+              // ID of self node or parent nodes.
+              // This line is for demonstration. If "#testID/id" field is not sent, saveValue will not be triggered.
+              saveValue: "#testID"
+            },
+          }
+          firstName: {
+            _q: {
+              // Income data
+              saveValue: "$"
+    
+              // Whatever data income flatte will not do anything about that field. Discards sent data.
+              saveValue: ".doNothing"
 
-          // Whatever data income flatte will not do anything about that field. Discards sent data.
-          saveValue: ".doNothing"
+              // Filter income value.
+              saveValue: {filter:"lowercase"}
 
-          // Filter income value.
-          saveValue: {filter:"lowercase"}
+              // Discard income data and set as defined
+              saveValue: null / true / false / "a string" / {"an":"object"} / ["an","array"]
 
-          // Discard income data and set as defined
-          saveValue: null / true / false / "a string" / {"an":"object"} / ["an","array"]
-
-          // Predefined
-          saveValue: ".timestamp" / ".myFunction('213')"
-        },
+              // Predefined
+              saveValue: ".timestamp" / ".myFunction('213')"
+            },
+          }
+        }
       }
     }
   }
