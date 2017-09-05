@@ -68,9 +68,9 @@ flatte.do([
 If we have a database like;
 ```json
 {
-  customers: {
-    customerID-1: {
-      uid: "AYhGlquQYfOspZKxMb8w3TNTDYT2"
+  "customers": {
+    "customerID-1": {
+      "uid": "AYhGlquQYfOspZKxMb8w3TNTDYT2"
     }
   }
 }
