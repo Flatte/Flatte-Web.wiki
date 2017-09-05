@@ -16,32 +16,36 @@
 ## Examples
 ```javascript
 {
-  testID: {
-    _q: {
-      ID: true
-    },
+  tests: {
     childs: {
-      id: {
+      testID: {
         _q: {
-          // ID of self node or parent nodes.
-          // This line is for demonstration. If "#testID/id" field is not sent, saveValue will not be triggered.
-          deleteValue: "#testID"
+          ID: true
         },
-      }
-      firstName: {
-        _q: {
-          // Income data
-          deleteValue: "$"
+        childs: {
+          id: {
+            _q: {
+              // ID of self node or parent nodes.
+              // This line is for demonstration. If "#testID/id" field is not sent, saveValue will not be triggered.
+              deleteValue: "#testID"
+            },
+          }
+          firstName: {
+            _q: {
+              // Income data
+              deleteValue: "$"
 
-          // Whatever data income flatte will not do anything about that field. Discards sent data.
-          deleteValue: ".doNothing"
+              // Whatever data income flatte will not do anything about that field. Discards sent data.
+              deleteValue: ".doNothing"
 
-          // Discard income data and set as defined
-          deleteValue: null / true / false / "a string" / {"an":"object"} / ["an","array"]
+              // Discard income data and set as defined
+              deleteValue: null / true / false / "a string" / {"an":"object"} / ["an","array"]
 
-          // Predefined
-          deleteValue: ".timestamp" / ".myFunction('213')"
-        },
+              // Predefined
+              deleteValue: ".timestamp" / ".myFunction('213')"
+            },
+          }
+        }
       }
     }
   }
