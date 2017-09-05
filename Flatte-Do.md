@@ -122,6 +122,3 @@ _Result_
   }
 }
 ```
-
-> _We recommend you to think various complex scenarios and make some tests.
-[Flatte Manifest Builder](https://flatte.maxabab.com/) will help you to create a manifest and you can run your tests, easily_
