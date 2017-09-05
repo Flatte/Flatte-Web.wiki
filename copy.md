@@ -9,8 +9,8 @@
       // Simple
       copy: [{
         path: "copy/field/path",
-        save: "$",
-        delete: ".null"
+        saveValue: "$",
+        deleteValue: ".null"
       }]
     }
   }
@@ -21,10 +21,10 @@ The path of copy collection. You can use parent nodes' ID's with # (hastag).
 
 **Available Options**: String.
 
-## save
+## saveValue
 The same usage with "[saveValue](https://github.com/Flatte/Flatte-Web/wiki/saveValue)".
 
-## delete
+## deleteValue
 The same usage with "[deleteValue](https://github.com/Flatte/Flatte-Web/wiki/deleteValue)".
 
 ## Examples
@@ -39,12 +39,12 @@ This example creates/updates/deletes a copy in contacts collection and creates/u
           copy: [
             {
               path: "contacts/#customerID",
-              save: "$",
-              delete: ".doNothing"
+              saveValue: "$",
+              deleteValue: ".doNothing"
             },{
               path: "users/#customerID",
-              save: "$",
-              delete: null
+              saveValue: "$",
+              deleteValue: null
             }
           ]
         },
@@ -54,8 +54,8 @@ This example creates/updates/deletes a copy in contacts collection and creates/u
               copy: [
                 {
                   path: "customersList/#customerID",
-                  save: "$",
-                  delete: ".null"
+                  saveValue: "$",
+                  deleteValue: ".null"
                 }
               ]
             }
