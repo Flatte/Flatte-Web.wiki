@@ -1,6 +1,6 @@
 "copy" can be defined in manifest under the "_q" property of any node. That creates a copy field to any path. "copy" will be triggered, if data is sent or if "set" option is defined (as "true") while "flatte.do" function called. Otherwise it will never work.
 
-"copy" property is Array. You can add unlimited copies to any node.
+"copy" property is an array. You can add unlimited copies to any node.
 
 ```javascript
 {
