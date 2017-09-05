@@ -74,3 +74,5 @@ This example checks for age and appends a maturity field in the collection.
   }
 }
 ```
+
+![function](https://github.com/Flatte/Flatte-Web/blob/master/wiki/assets/function.gif?raw=true)
