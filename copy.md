@@ -31,7 +31,7 @@ The same usage with "[deleteValue](https://github.com/Flatte/Flatte-Web/wiki/del
 ```javascript
 {
   customers: {
-    {
+    childs: {
       customerID: {
         _q: {
           ID: true,
