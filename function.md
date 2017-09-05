@@ -46,6 +46,8 @@ This example checks for age and appends a maturity field in the collection.
                   var res = {}, maturity;
 
                   if (typeof $data !== "number") {
+                    // If function reject flatte.do action will be breaked and won't resume save to database.
+                    // It will return error to user.
                     reject({code:"InvalidAge",message:"Age is not a valid number."})
                     return false;
                   }
@@ -57,7 +59,7 @@ This example checks for age and appends a maturity field in the collection.
                                "Elderly"
 
 
-                  res[ref + "/maturity"];
+                  res[ref + "/maturity"] = maturity;
                   resolve(res);
                 });
               }
