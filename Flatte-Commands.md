@@ -1,5 +1,5 @@
 ## flatte.db
-returns a firebase.database() object.
+Returns a firebase.database() object.
 ```javascript
 // flatte call
 flatte.db().ref('app').once("value",function(snapShot){});
@@ -9,7 +9,7 @@ firebase.database().ref('app').once("value",function(snapShot){});
 ```
 
 ## flatte.dbRef
-returns a firebase.database().ref function.
+Returns a firebase.database().ref function.
 ```javascript
 // flatte call
 flatte.dbRef('app').once("value",function(snapShot){});
@@ -19,7 +19,7 @@ firebase.database().ref('app').once("value",function(snapShot){});
 ```
 
 ## flatte.dbTime
-returns a firebase server timestamp object.
+Returns a firebase server timestamp object.
 ```javascript
 // flatte call
 timestamp = flatte.dbTime();
@@ -29,7 +29,7 @@ timestamp = firebase.database.ServerValue.TIMESTAMP;
 ```
 
 ## flatte.dbKey
-returns a firebase new id.
+Returns a firebase new id.
 ```javascript
 // flatte call
 groupID = flatte.dbKey();
@@ -39,7 +39,7 @@ groupID = firebase.database().ref().push().key;
 ```
 
 ## flatte.cleanData
-returns a clean json object. Removes #(hastag) properties of object.
+Returns a clean json object. Removes #(hastag) properties of object.
 ```javascript
 groupData = flatte.cleanData(groupData);
 ```
