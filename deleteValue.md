@@ -35,10 +35,10 @@
               // Income data
               deleteValue: "$"
 
-              // Whatever data income flatte will not do anything about that field. Discards sent data.
+              // Whatever data is sent, flatte will not do anything about that field. Discards sent data.
               deleteValue: ".doNothing"
 
-              // Discard income data and set as defined
+              // Discard incoming data and set as defined
               deleteValue: null / true / false / "a string" / {"an":"object"} / ["an","array"]
 
               // Predefined
@@ -52,4 +52,4 @@
 }
 ```
 
-> _**!Important**: Predefined function is not supported to recieve income data for now. You can pass constants as written in brackets_
+> _**!Important**: Predefined function is not supported to recieve incoming data for now. You can pass constants as written in brackets_
