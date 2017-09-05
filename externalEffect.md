@@ -68,6 +68,7 @@ Key name of found collection. You can use parent nodes' ID's with # (hastag).
 The same usage with "[saveValue](https://github.com/Flatte/Flatte-Web/wiki/saveValue)".
 
 ## Examples
+This example updates or deletes group names in users collection if name of group is changed or deleted.
 ```javascript
 {
   groups: {
