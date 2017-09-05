@@ -58,7 +58,7 @@ The same usage with "[deleteValue](https://github.com/Flatte/Flatte-Web/wiki/del
           ]
         }
       }
-    },
+    }
   }
 }
 ```
