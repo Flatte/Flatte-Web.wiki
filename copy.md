@@ -17,7 +17,7 @@
 }
 ```
 ## path:
-The path of copy collection field. You can use parent nodes' ID's with # (hastag).
+The path of copy collection. You can use parent nodes' ID's with # (hastag).
 
 **Available Options**: String.
 
