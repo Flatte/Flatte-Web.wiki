@@ -65,7 +65,7 @@ flatte.do([
 **Available Options**: false / true / "permanent"
 
 ## Examples
-### Example 1
+#### Example 1
 This will append "firstName" and "lastName" to "customerID-1"
 ```javascript
 flatte.do([
@@ -76,7 +76,7 @@ flatte.do([
   }
 ]);
 ```
-### Example 2
+#### Example 2
 This will replace "firstName" and "lastName" of "customerID-1" with "age" and "genre".
 ```javascript
 flatte.do([
