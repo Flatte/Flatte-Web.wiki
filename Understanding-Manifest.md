@@ -31,7 +31,7 @@ Every child nodes will be stored in this property.
 This manifest makes customer firstName uppercase and makes a copy customer firstName (as sent case) under contact collection.
 ```json
 {
-  "customer": {
+  "customers": {
     "childs": {
       "customerID": {
         "_q": {
