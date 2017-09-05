@@ -48,7 +48,6 @@ The same usage with "[deleteValue](https://github.com/Flatte/Flatte-Web/wiki/del
     childs: {
       firstName: {
         _q: {
-          ID: true,
           copy: [
             {
               path: "customerLists/#customerID/firstName",
