@@ -90,11 +90,11 @@ flatte.do([
 _Result_
 ```json
 {
-  customers: {
-    customerID-1: {
-      uid: "AYhGlquQYfOspZKxMb8w3TNTDYT2",
-      firstName: "John",
-      lastName: "Doe"
+  "customers": {
+    "customerID-1": {
+      "uid": "AYhGlquQYfOspZKxMb8w3TNTDYT2",
+      "firstName": "John",
+      "lastName": "Doe"
     }
   }
 }
@@ -114,11 +114,11 @@ flatte.do([
 _Result_
 ```json
 {
-  customers: {
-    customerID-1: {
-      uid: "AYhGlquQYfOspZKxMb8w3TNTDYT2",
-      age: 12,
-      genre: "Male"
+  "customers": {
+    "customerID-1": {
+      "uid": "AYhGlquQYfOspZKxMb8w3TNTDYT2",
+      "age": 12,
+      "genre": "Male"
     }
   }
 }
