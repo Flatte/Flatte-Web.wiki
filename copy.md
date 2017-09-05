@@ -28,7 +28,7 @@ The same usage with "[saveValue](https://github.com/Flatte/Flatte-Web/wiki/saveV
 The same usage with "[deleteValue](https://github.com/Flatte/Flatte-Web/wiki/deleteValue)".
 
 ## Examples
-This example creates/updates/deletes a copy in contacts collection and creates/updates/deletes a firstname copy in contactsList collection.
+This example creates/updates/deletes a copy in contacts collection and creates/updates/deletes a copy in contactsList collection as "#customerID = firstName".
 ```javascript
 {
   customers: {
@@ -53,7 +53,7 @@ This example creates/updates/deletes a copy in contacts collection and creates/u
             _q: {
               copy: [
                 {
-                  path: "customersList/#customerID/firstName",
+                  path: "customersList/#customerID",
                   save: "$",
                   delete: ".null"
                 }
