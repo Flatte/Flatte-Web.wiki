@@ -13,7 +13,7 @@
 }
 ```
 
-**Available Options**: "$" (Means Income Data) / filters / JS variable types / predefined templates.
+**Available Options**: "$" (Means Income Data) / ".doNothing" / filters / JS variable types / predefined templates.
 
 **Available filters**:
 * uppercase
@@ -63,6 +63,8 @@
         _q: {
           // Income data
           saveValue: "$"
+          // Whatever data income flatte will not do anything about that field. Discards sent data.
+          saveValue: ".doNothing"
           // Discard income data and set as defined
           saveValue: null / true / false / "a string" / {"an":"object"} / ["an","array"]
           // Predefined
