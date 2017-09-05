@@ -4,7 +4,7 @@
 {
   node: {
     _q:{
-      // Simple options
+      // Simple
       deleteValue: null
     }
   }
