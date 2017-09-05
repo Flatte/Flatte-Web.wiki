@@ -1,4 +1,4 @@
-"deleteValue" can be defined in manifest under the "_q" property of any node. That defines the value of actual node on delete command. "deleteValue" will be triggered, if data is sent or if "set" option is defined (as "true" or "permanent") while "flatte.do" function called. Otherwise it will never work.
+"deleteValue" can be defined in manifest under the "_q" property of any node. That defines the value of actual node on delete command. "deleteValue" will be triggered, if data is sent or if "set" option is defined (as "true") while "flatte.do" function called. Otherwise it will never work.
 
 ```javascript
 {
