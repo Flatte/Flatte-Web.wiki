@@ -71,7 +71,7 @@ The same usage with "[saveValue](https://github.com/Flatte/Flatte-Web/wiki/saveV
 ```javascript
 {
   groups: {
-    {
+    childs: {
       groupID: {
         _q: {
           ID: true,
