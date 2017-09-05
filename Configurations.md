@@ -17,7 +17,7 @@ flatte.settings().con = firebaseCon;
 /********* Multiple options defining *********/
 flatte.settings({con : firebaseCon});
 
-/********* if sent with true, flatte will delete all settings with new income. *********/
+/********* if sent with true, flatte will replace all settings with the new object. *********/
 flatte.settings({con : firebaseCon}, true);
 ```
 
