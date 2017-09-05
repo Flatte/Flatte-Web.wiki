@@ -116,7 +116,6 @@ _Result_
 {
   "customers": {
     "customerID-1": {
-      "uid": "AYhGlquQYfOspZKxMb8w3TNTDYT2",
       "age": 12,
       "genre": "Male"
     }
