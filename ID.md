@@ -2,9 +2,13 @@ ID's can be defined in manifest under the _q property of any node. That defines 
 
 ```javascript
 {
-  testID: {
-    _q:{
-      ID: true
+  node: {
+    childs: {
+      nodeID: {
+        _q:{
+          ID: true
+        }
+      }
     }
   }
 }
@@ -15,19 +19,23 @@ ID's can be defined in manifest under the _q property of any node. That defines 
 If any node has "ID:true", you can use that node with # (hash tag) in trailing childs.
 ```javascript
 {
-  testID: {
-    _q: {
-      ID: true,
-      copy: {
-        path: "copyCollection/#testID",
-        save: "$",
-        delete: null
-      }
-    },
+  tests: {
     childs: {
-      thisNodeID: {
-        _q:{
-          saveValue: "#testID"
+      testID: {
+        _q: {
+          ID: true,
+          copy: {
+            path: "copyCollection/#testID",
+            save: "$",
+            delete: null
+          }
+        },
+        childs: {
+          thisNodeID: {
+            _q:{
+              saveValue: "#testID"
+            }
+          }
         }
       }
     }
