@@ -30,3 +30,5 @@ _Do not hasitate to open an issue. We are waiting for your collaborations to bri
 * [Flatte Commands](https://github.com/Flatte/Flatte-Web/wiki/Flatte-Commands)
 * [Flatte Do](https://github.com/Flatte/Flatte-Web/wiki/Flatte-Do)
 
+**Flatte Manifest Builder**
+* [Overview](https://github.com/Flatte/Flatte-Web/wiki/Flatte-Manifest-Builder-Overview)
