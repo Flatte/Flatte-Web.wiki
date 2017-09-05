@@ -30,31 +30,35 @@ The same usage with "[deleteValue](https://github.com/Flatte/Flatte-Web/wiki/del
 ## Examples
 ```javascript
 {
-  customerID: {
-    _q: {
-      ID: true,
-      copy: [
-        {
-          path: "contacts/#customerID",
-          save: "$",
-          delete: ".doNothing"
-        },{
-          path: "users/#customerID",
-          save: "$",
-          delete: null
-        }
-      ]
-    },
-    childs: {
-      firstName: {
+  customers: {
+    {
+      customerID: {
         _q: {
+          ID: true,
           copy: [
             {
-              path: "customersList/#customerID/firstName",
+              path: "contacts/#customerID",
               save: "$",
-              delete: ".null"
+              delete: ".doNothing"
+            },{
+              path: "users/#customerID",
+              save: "$",
+              delete: null
             }
           ]
+        },
+        childs: {
+          firstName: {
+            _q: {
+              copy: [
+                {
+                  path: "customersList/#customerID/firstName",
+                  save: "$",
+                  delete: ".null"
+                }
+              ]
+            }
+          }
         }
       }
     }
